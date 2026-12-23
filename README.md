@@ -3,7 +3,7 @@
 
 ## 🚀 Project Links
 
-- **GitHub Repository:** 
+- **GitHub Repository:** https://github.com/anjalipatial683-sketch/Employee-Attrition.git
 - **Live Streamlit App:** https://employee-attrition-y4hj7pmvq74wm2wkghbtdo.streamlit.app/
 
 ## 📌 Project Overview
