@@ -1,6 +1,11 @@
 # ✨ AURUM Attrition Studio
 ### Employee Attrition Prediction using Machine Learning
 
+## 🚀 Project Links
+
+- **GitHub Repository:** 
+- **Live Streamlit App:** https://employee-attrition-y4hj7pmvq74wm2wkghbtdo.streamlit.app/
+
 ## 📌 Project Overview
 AURUM Attrition Studio is a Machine Learning project designed to analyze employee data and predict whether an employee is likely to leave the company.
 
